@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+# Supplied by Spotter; copy into data/ before running (see README)
+data/train_test.csv
+data/validation.csv
+docs/
